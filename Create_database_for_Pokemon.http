@@ -1,0 +1,6 @@
+@Create_database_for_Pokemon_HostAddress = http://localhost:5135
+
+GET {{Create_database_for_Pokemon_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
